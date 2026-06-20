@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TVA Swimming Pool Services | Professional Pool Construction & Maintenance</title>
+    <meta name="description" content="Professional swimming pool services in Bangalore. Pool construction, AMC, repair, and equipment. 5.0 Justdial Rating. JD Verified.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: '#1E40AF',
+                            secondary: '#3B82F6',
+                            cta: '#F97316',
+                            bg: '#EFF6FF',
+                            text: '#1E3A8A'
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Poppins', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif']
+                    },
+                    animation: {
+                        'marquee': 'marquee 30s linear infinite',
+                        'marquee-reverse': 'marquee-reverse 30s linear infinite',
+                        'blob': 'blob 7s infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        marquee: {
+                            '0%': { transform: 'translateX(0%)' },
+                            '100%': { transform: 'translateX(-50%)' }
+                        },
+                        'marquee-reverse': {
+                            '0%': { transform: 'translateX(-50%)' },
+                            '100%': { transform: 'translateX(0%)' }
+                        },
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                            '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '100%': { transform: 'translate(0px, 0px) scale(1)' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom CSS & Glassmorphism */
+        body { font-family: 'Open Sans', sans-serif; color: #1E3A8A; background-color: #FAFAFA; overflow-x: hidden; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .glass-dark {
+            background: rgba(30, 64, 175, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* Animated border */
+        .animated-border {
+            position: relative;
+            background: #fff;
+            background-clip: padding-box;
+            border: 1px solid transparent;
+            border-radius: 1rem;
+        }
+        .animated-border::before {
+            content: '';
+            position: absolute;
+            inset: -2px;
+            z-index: -1;
+            border-radius: inherit;
+            background: linear-gradient(90deg, #3B82F6, #F97316, #3B82F6);
+            background-size: 200% 200%;
+            animation: gradientBorder 3s ease infinite;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .animated-border:hover::before {
+            opacity: 1;
+        }
+        
+        @keyframes gradientBorder {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Wave motif */
+        .wave-bottom {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        .wave-bottom svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 60px;
+        }
+        .wave-bottom .shape-fill { fill: #FAFAFA; }
+
+        .wave-top {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+        }
+        .wave-top svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 60px;
+        }
+        .wave-top .shape-fill { fill: #FAFAFA; }
+
+        /* Lightbox */
+        #lightbox { transition: opacity 0.3s ease; opacity: 0; pointer-events: none; }
+        #lightbox.active { opacity: 1; pointer-events: auto; }
+        body.lightbox-open { overflow: hidden; }
+
+        /* Initial state for motion elements */
+        .motion-fade { opacity: 0; transform: translateY(20px); }
+        .motion-scale { opacity: 0; transform: scale(0.95); }
+    </style>
+</head>
+<body class="antialiased relative pb-[70px] md:pb-0">
+
+    <!-- 1. Top Utility Bar -->
+    <div class="hidden md:flex bg-brand-primary text-white text-sm py-2 px-6 justify-between items-center z-50 relative">
+        <div class="flex items-center space-x-6">
+            <span class="flex items-center"><i data-lucide="phone" class="w-4 h-4 mr-2"></i> +91-9606260638</span>
+            <span class="flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2"></i> Devanahalli Area, Bangalore</span>
+        </div>
+        <div class="flex items-center space-x-4 font-medium">
+            <span class="flex items-center text-yellow-400"><i data-lucide="star" class="w-4 h-4 mr-1 fill-current"></i> 5.0 JD Rating</span>
+            <span class="bg-blue-800 px-2 py-1 rounded text-xs">JD Trust & Verified</span>
+            <span>6 Years in Business</span>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Navigation -->
+    <header class="glass sticky top-0 w-full z-40 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="w-10 h-10 bg-gradient-to-br from-brand-secondary to-brand-primary rounded-xl flex items-center justify-center mr-3 shadow-lg">
+                        <i data-lucide="waves" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <span class="font-heading font-bold text-xl text-brand-primary tracking-tight">TVA<br><span class="text-sm font-medium text-gray-500 leading-none">Pool Services</span></span>
+                </div>
+                
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8 items-center">
+                    <a href="#services" class="text-gray-700 hover:text-brand-primary font-medium transition-colors">Services</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-brand-primary font-medium transition-colors">Gallery</a>
+                    <a href="#process" class="text-gray-700 hover:text-brand-primary font-medium transition-colors">Process</a>
+                    <a href="#reviews" class="text-gray-700 hover:text-brand-primary font-medium transition-colors">Reviews</a>
+                    
+                    <div class="flex items-center space-x-3 ml-4">
+                        <a href="tel:+919606260638" class="flex items-center justify-center w-10 h-10 rounded-full bg-brand-bg text-brand-primary hover:bg-brand-primary hover:text-white transition-colors">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </a>
+                        <a href="https://wa.me/919606260638" target="_blank" class="flex items-center justify-center px-5 py-2.5 rounded-full bg-green-500 text-white font-medium hover:bg-green-600 transition-colors shadow-md shadow-green-500/20">
+                            <i data-lucide="message-circle" class="w-4 h-4 mr-2"></i> WhatsApp
+                        </a>
+                    </div>
+                </nav>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-brand-primary focus:outline-none p-2">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#services" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-primary hover:bg-brand-bg">Services</a>
+                <a href="#gallery" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-primary hover:bg-brand-bg">Gallery</a>
+                <a href="#process" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-primary hover:bg-brand-bg">Process</a>
+                <a href="#reviews" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-primary hover:bg-brand-bg">Reviews</a>
+                <a href="#location" class="block px-3 py-3 rounded-md text-base font-medium text-gray-700 hover:text-brand-primary hover:bg-brand-bg">Location</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. Hero Section -->
+    <section class="relative pt-20 pb-32 lg:pt-32 lg:pb-48 overflow-hidden bg-brand-bg">
+        <!-- Animated Blobs -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-60">
+            <div class="absolute top-0 -left-4 w-72 h-72 bg-blue-300 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob"></div>
+            <div class="absolute top-0 -right-4 w-72 h-72 bg-cyan-300 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob animation-delay-2000"></div>
+            <div class="absolute -bottom-8 left-20 w-72 h-72 bg-blue-200 rounded-full mix-blend-multiply filter blur-2xl opacity-70 animate-blob animation-delay-4000"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left motion-fade">
+                    <div class="inline-flex items-center px-3 py-1 rounded-full bg-blue-100 text-brand-primary text-sm font-semibold mb-6 border border-blue-200 shadow-sm">
+                        <span class="flex h-2 w-2 rounded-full bg-brand-primary mr-2"></span>
+                        Trusted Pool Experts in Bangalore
+                    </div>
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-heading font-extrabold tracking-tight text-gray-900 mb-6 leading-tight">
+                        Dive Into <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-primary to-cyan-500">Perfection</span> With Our Pool Services
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0 font-body leading-relaxed">
+                        From custom construction to reliable AMC maintenance. Backed by 6 years of expertise, 5-star ratings, and JD Trust verification.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4 justify-center lg:justify-start mb-10">
+                        <a href="tel:+919606260638" class="group relative px-8 py-4 bg-brand-cta text-white font-bold rounded-full overflow-hidden shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all focus:outline-none focus:ring-4 focus:ring-orange-300">
+                            <span class="absolute inset-0 w-full h-full -mt-1 rounded-lg opacity-30 bg-gradient-to-b from-transparent via-transparent to-black"></span>
+                            <span class="relative flex items-center justify-center">
+                                <i data-lucide="phone-call" class="w-5 h-5 mr-2 group-hover:animate-pulse"></i> Call for Quote
+                            </span>
+                        </a>
+                        <a href="#gallery" class="px-8 py-4 bg-white text-brand-primary font-bold rounded-full border border-gray-200 hover:border-brand-secondary hover:bg-gray-50 transition-all shadow-sm focus:outline-none focus:ring-4 focus:ring-blue-100 flex items-center justify-center">
+                            View Our Work <i data-lucide="arrow-right" class="w-5 h-5 ml-2"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="grid grid-cols-3 gap-4 border-t border-gray-200/60 pt-6">
+                        <div>
+                            <p class="text-3xl font-bold text-brand-primary">5.0</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide font-medium mt-1">Justdial Rating</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-brand-primary">6+</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide font-medium mt-1">Years Experience</p>
+                        </div>
+                        <div>
+                            <p class="text-3xl font-bold text-brand-primary">100%</p>
+                            <p class="text-xs text-gray-500 uppercase tracking-wide font-medium mt-1">Verified Trust</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative lg:h-[600px] flex items-center justify-center motion-scale">
+                    <!-- Premium Visual Element -->
+                    <div class="relative w-full max-w-lg aspect-square lg:aspect-auto lg:h-[500px] rounded-[2rem] overflow-hidden shadow-2xl animate-float border-4 border-white">
+                        <img src="https://placehold.co/800x1000/1E40AF/FFFFFF?text=Pool+Visual" alt="Beautiful swimming pool constructed by TVA Services" class="w-full h-full object-cover">
+                        <!-- Glassmorphic overlay card -->
+                        <div class="absolute bottom-6 left-6 right-6 glass-card p-4 rounded-xl flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-4">
+                                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-gray-900">JD Verified</p>
+                                    <p class="text-sm text-gray-600">Trusted Professional</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="wave-bottom text-white">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <!-- 4. Trust Strip (Infinite Marquee) -->
+    <section class="py-10 bg-white border-b border-gray-100 overflow-hidden relative">
+        <div class="absolute left-0 top-0 w-24 h-full bg-gradient-to-r from-white to-transparent z-10"></div>
+        <div class="absolute right-0 top-0 w-24 h-full bg-gradient-to-l from-white to-transparent z-10"></div>
+        
+        <div class="flex w-[200%] animate-marquee">
+            <!-- Double the content for seamless looping -->
+            <div class="flex w-1/2 justify-around items-center">
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Pool Construction</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Readymade Pools</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Annual Maintenance</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Repair Services</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Filtration Systems</span>
+            </div>
+            <div class="flex w-1/2 justify-around items-center">
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Pool Construction</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Readymade Pools</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Annual Maintenance</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Repair Services</span>
+                <span class="text-xl font-heading font-semibold text-gray-400 flex items-center mx-8"><i data-lucide="check-circle-2" class="w-5 h-5 mr-2 text-brand-secondary"></i> Filtration Systems</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Services Grid -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 motion-fade">
+                <h2 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">Our Expertise</h2>
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-gray-900">Comprehensive Pool Services</h3>
+                <p class="mt-4 text-gray-600 text-lg">We handle everything from initial design and construction to ongoing maintenance and equipment supply.</p>
+            </div>
+
+            <!-- Bento Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Service 1 (Large) -->
+                <div class="animated-border lg:col-span-2 group motion-fade">
+                    <div class="bg-brand-bg rounded-2xl p-8 h-full transition-transform duration-300 group-hover:-translate-y-1 relative overflow-hidden">
+                        <div class="absolute right-0 top-0 opacity-5 group-hover:opacity-10 transition-opacity transform translate-x-1/4 -translate-y-1/4">
+                            <i data-lucide="hammer" class="w-64 h-64 text-brand-primary"></i>
+                        </div>
+                        <div class="w-14 h-14 rounded-xl bg-brand-primary text-white flex items-center justify-center mb-6 shadow-lg shadow-blue-500/30">
+                            <i data-lucide="hammer" class="w-7 h-7"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">Pool Construction/Contractors</h4>
+                        <p class="text-gray-600 text-lg max-w-md">Custom-designed concrete and luxury swimming pools built to your exact specifications. From excavation to final tiling, we manage the entire project.</p>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="animated-border group motion-fade">
+                    <div class="bg-white border border-gray-100 shadow-sm rounded-2xl p-8 h-full transition-transform duration-300 group-hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-secondary flex items-center justify-center mb-6">
+                            <i data-lucide="box" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Readymade Swimming Pools</h4>
+                        <p class="text-gray-600">Quick installation fiberglass and readymade pools for those who want a faster, cost-effective solution without compromising quality.</p>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="animated-border group motion-fade">
+                    <div class="bg-white border border-gray-100 shadow-sm rounded-2xl p-8 h-full transition-transform duration-300 group-hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-secondary flex items-center justify-center mb-6">
+                            <i data-lucide="calendar-check" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Pool AMC</h4>
+                        <p class="text-gray-600">Annual Maintenance Contracts to keep your pool crystal clear year-round. Regular cleaning, chemical balancing, and system checks.</p>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="animated-border group motion-fade">
+                    <div class="bg-white border border-gray-100 shadow-sm rounded-2xl p-8 h-full transition-transform duration-300 group-hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-secondary flex items-center justify-center mb-6">
+                            <i data-lucide="wrench" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Pool Repair & Services</h4>
+                        <p class="text-gray-600">Expert diagnosis and repair for leaks, crack fixing, tile replacement, and pump/motor troubleshooting.</p>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="animated-border group motion-fade">
+                    <div class="bg-white border border-gray-100 shadow-sm rounded-2xl p-8 h-full transition-transform duration-300 group-hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-brand-secondary flex items-center justify-center mb-6">
+                            <i data-lucide="filter" class="w-6 h-6"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Filtration & Equipment</h4>
+                        <p class="text-gray-600">Supply, installation, and maintenance of high-quality sand filters, pumps, lighting, and advanced purification systems.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Gallery Section -->
+    <section id="gallery" class="py-24 bg-gray-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12 motion-fade">
+                <div class="max-w-2xl">
+                    <h2 class="text-cyan-400 font-bold tracking-wider uppercase text-sm mb-2">Our Portfolio</h2>
+                    <h3 class="text-3xl md:text-4xl font-heading font-bold text-white">Featured Projects</h3>
+                </div>
+                <p class="text-gray-400 mt-4 md:mt-0 text-sm italic">* Replace placeholders with real images later</p>
+            </div>
+
+            <!-- CSS Grid Gallery -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[200px]">
+                <!-- Item 1 -->
+                <div class="relative group rounded-xl overflow-hidden cursor-pointer md:col-span-2 md:row-span-2 motion-fade" onclick="openLightbox('https://placehold.co/1200x800/222/FFF?text=Custom+Pool+Construction')">
+                    <img src="https://placehold.co/800x800/222/FFF?text=Custom+Pool+Construction" alt="Custom Pool Construction" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
+                        <h4 class="text-xl font-bold text-white translate-y-4 group-hover:translate-y-0 transition-transform duration-300">Custom Concrete Pool</h4>
+                        <p class="text-cyan-300 text-sm translate-y-4 group-hover:translate-y-0 transition-transform duration-300 delay-75">Construction Phase</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="relative group rounded-xl overflow-hidden cursor-pointer motion-fade" onclick="openLightbox('https://placehold.co/800x600/333/FFF?text=Readymade+Pool')">
+                    <img src="https://placehold.co/600x600/333/FFF?text=Readymade+Pool" alt="Readymade Pool" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="relative group rounded-xl overflow-hidden cursor-pointer motion-fade" onclick="openLightbox('https://placehold.co/800x600/444/FFF?text=Pool+Filtration')">
+                    <img src="https://placehold.co/600x600/444/FFF?text=Pool+Filtration" alt="Pool Filtration" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="relative group rounded-xl overflow-hidden cursor-pointer md:col-span-2 motion-fade" onclick="openLightbox('https://placehold.co/1000x500/555/FFF?text=Maintenance+Work')">
+                    <img src="https://placehold.co/1000x500/555/FFF?text=Maintenance+Work" alt="Maintenance Work" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                        <i data-lucide="zoom-in" class="w-8 h-8 text-white"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="fixed inset-0 z-[100] bg-black/95 backdrop-blur-sm flex items-center justify-center">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-white hover:text-gray-300 focus:outline-none p-2 rounded-full bg-white/10 hover:bg-white/20 transition-colors">
+            <i data-lucide="x" class="w-8 h-8"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="Enlarged view" class="max-w-[90vw] max-h-[85vh] object-contain rounded-lg shadow-2xl">
+    </div>
+
+    <!-- 7. Process Section -->
+    <section id="process" class="py-24 bg-brand-bg relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 motion-fade">
+                <h2 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">How We Work</h2>
+                <h3 class="text-3xl md:text-4xl font-heading font-bold text-gray-900">Seamless Process, Perfect Pools</h3>
+            </div>
+
+            <div class="relative">
+                <!-- Connecting Line -->
+                <div class="hidden md:block absolute top-12 left-0 w-full h-0.5 bg-blue-200"></div>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-10">
+                    <!-- Step 1 -->
+                    <div class="relative text-center motion-fade">
+                        <div class="w-24 h-24 mx-auto bg-white border-4 border-brand-primary text-brand-primary rounded-full flex items-center justify-center shadow-lg relative z-10 mb-6 text-2xl font-bold">01</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Enquiry & Survey</h4>
+                        <p class="text-gray-600 text-sm">We discuss your needs and conduct a thorough site inspection.</p>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="relative text-center motion-fade" style="transition-delay: 100ms">
+                        <div class="w-24 h-24 mx-auto bg-white border-4 border-brand-secondary text-brand-secondary rounded-full flex items-center justify-center shadow-lg relative z-10 mb-6 text-2xl font-bold">02</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Design & Quote</h4>
+                        <p class="text-gray-600 text-sm">Detailed 3D designs and transparent cost estimations provided.</p>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="relative text-center motion-fade" style="transition-delay: 200ms">
+                        <div class="w-24 h-24 mx-auto bg-brand-primary text-white border-4 border-white rounded-full flex items-center justify-center shadow-lg shadow-blue-500/40 relative z-10 mb-6 text-2xl font-bold">03</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Execution</h4>
+                        <p class="text-gray-600 text-sm">Professional construction or installation with strict quality control.</p>
+                    </div>
+                    <!-- Step 4 -->
+                    <div class="relative text-center motion-fade" style="transition-delay: 300ms">
+                        <div class="w-24 h-24 mx-auto bg-white border-4 border-brand-cta text-brand-cta rounded-full flex items-center justify-center shadow-lg relative z-10 mb-6 text-2xl font-bold">04</div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Handover & AMC</h4>
+                        <p class="text-gray-600 text-sm">Final testing, handover, and ongoing maintenance support.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Reviews & 9. Why Choose Us (Combined Trust Area) -->
+    <section id="reviews" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                
+                <!-- Reviews Left Side -->
+                <div class="motion-fade">
+                    <h2 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">Client Testimonials</h2>
+                    <h3 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mb-8">What Our Clients Say</h3>
+                    
+                    <div class="relative bg-brand-bg rounded-3xl p-8 md:p-10 border border-blue-100 shadow-sm">
+                        <!-- Quote icon -->
+                        <div class="absolute -top-6 -left-6 w-12 h-12 bg-brand-cta rounded-full flex items-center justify-center text-white shadow-lg">
+                            <i data-lucide="quote" class="w-6 h-6 fill-current"></i>
+                        </div>
+                        
+                        <div class="flex items-center space-x-1 text-yellow-400 mb-6">
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                            <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                        </div>
+                        
+                        <p class="text-xl md:text-2xl font-heading font-medium text-gray-800 leading-relaxed mb-6">
+                            "Tva Swimming Pool Services exceeded my expectations with their cost-efficient and quick service! Their flexible appointment options made scheduling a breeze."
+                        </p>
+                        
+                        <div class="flex items-center justify-between border-t border-gray-200/60 pt-6">
+                            <div>
+                                <p class="font-bold text-gray-900">Verified Customer</p>
+                                <p class="text-sm text-gray-500">Via Justdial</p>
+                            </div>
+                            <div class="flex items-center bg-white px-3 py-1 rounded-full border border-gray-200 shadow-sm">
+                                <span class="font-bold text-brand-primary mr-2">5.0</span>
+                                <span class="text-xs text-gray-500 uppercase">JD Rating</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Why Choose Us Right Side -->
+                <div class="motion-fade">
+                    <h2 class="text-brand-secondary font-bold tracking-wider uppercase text-sm mb-2">Why Choose Us</h2>
+                    <h3 class="text-3xl md:text-4xl font-heading font-bold text-gray-900 mb-8">Trust & Reliability</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Point 1 -->
+                        <div class="flex items-start p-4 rounded-xl hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-100">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center text-brand-primary mr-4">
+                                <i data-lucide="award" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">6+ Years of Excellence</h4>
+                                <p class="text-gray-600 mt-1">Established reputation in Bangalore for delivering high-quality pool projects on time.</p>
+                            </div>
+                        </div>
+                        <!-- Point 2 -->
+                        <div class="flex items-start p-4 rounded-xl hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-100">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-4">
+                                <i data-lucide="shield-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">JD Trust & Verified</h4>
+                                <p class="text-gray-600 mt-1">Officially verified by Justdial, ensuring authentic business practices and secure transactions.</p>
+                            </div>
+                        </div>
+                        <!-- Point 3 -->
+                        <div class="flex items-start p-4 rounded-xl hover:bg-gray-50 transition-colors border border-transparent hover:border-gray-100">
+                            <div class="flex-shrink-0 w-12 h-12 rounded-full bg-orange-100 flex items-center justify-center text-brand-cta mr-4">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-gray-900">Local Bangalore Experts</h4>
+                                <p class="text-gray-600 mt-1">Based near Devanahalli. We understand local soil conditions, water quality, and climate needs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Location Section -->
+    <section id="location" class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-1 bg-white p-8 rounded-2xl shadow-sm border border-gray-100 motion-fade">
+                    <h3 class="text-2xl font-heading font-bold text-gray-900 mb-6">Contact & Location</h3>
+                    
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <i data-lucide="map-pin" class="w-6 h-6 text-brand-primary mr-4 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Address</h4>
+                                <p class="text-gray-600 mt-1 text-sm leading-relaxed">2, Shankar Enclave, Near Suradhenapura Bus Stop, Doddaballapur Main Road, Suradhenupura, Bangalore – 562157, Karnataka</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="phone" class="w-6 h-6 text-brand-primary mr-4 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Phone</h4>
+                                <a href="tel:+919606260638" class="text-brand-primary hover:underline mt-1 block font-medium">+91-9606260638</a>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="clock" class="w-6 h-6 text-brand-primary mr-4 flex-shrink-0 mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Business Hours</h4>
+                                <p class="text-gray-600 mt-1 text-sm">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="lg:col-span-2 rounded-2xl overflow-hidden shadow-sm border border-gray-100 h-[400px] lg:h-auto motion-fade">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d15540.3807217036!2d77.5348325!3d13.1565538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae21db0101b0b5%3A0xc610f44bb5d2b7d2!2sSuradhenupura%2C%20Karnataka%20562157!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="TVA Swimming Pool Services Location on Google Maps">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CTA Band -->
+    <section class="relative py-20 overflow-hidden glass-dark text-white motion-fade">
+        <div class="absolute inset-0 bg-brand-primary opacity-90 -z-10"></div>
+        <div class="absolute inset-0 bg-[url('https://placehold.co/1920x400/1E40AF/1E40AF?text=+')] bg-cover bg-center mix-blend-overlay opacity-30 -z-20"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-heading font-bold mb-6">Ready to Build Your Dream Pool?</h2>
+            <p class="text-blue-100 text-lg md:text-xl mb-10 max-w-2xl mx-auto">Get a free consultation and quote from Bangalore's trusted pool experts today.</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="tel:+919606260638" class="w-full sm:w-auto px-8 py-4 bg-white text-brand-primary font-bold rounded-full hover:bg-gray-100 transition-colors shadow-xl flex items-center justify-center text-lg">
+                    <i data-lucide="phone-call" class="w-5 h-5 mr-2"></i> Call +91-9606260638
+                </a>
+                <a href="https://wa.me/919606260638" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-green-500 text-white font-bold rounded-full hover:bg-green-600 transition-colors shadow-xl shadow-green-500/30 flex items-center justify-center text-lg">
+                    <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12 md:pb-12 pb-28 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div class="lg:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <div class="w-8 h-8 bg-brand-primary rounded-lg flex items-center justify-center mr-2">
+                            <i data-lucide="waves" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <span class="font-heading font-bold text-xl text-white">TVA Pools</span>
+                    </div>
+                    <p class="text-sm text-gray-400 leading-relaxed mb-4">Professional swimming pool contractors and maintenance experts in Bangalore. JD Verified & Trusted.</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-white font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#services" class="hover:text-brand-secondary transition-colors">Pool Construction</a></li>
+                        <li><a href="#services" class="hover:text-brand-secondary transition-colors">Readymade Pools</a></li>
+                        <li><a href="#services" class="hover:text-brand-secondary transition-colors">Annual Maintenance</a></li>
+                        <li><a href="#services" class="hover:text-brand-secondary transition-colors">Repair & Services</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-brand-secondary transition-colors">Home</a></li>
+                        <li><a href="#gallery" class="hover:text-brand-secondary transition-colors">Portfolio</a></li>
+                        <li><a href="#process" class="hover:text-brand-secondary transition-colors">Our Process</a></li>
+                        <li><a href="#reviews" class="hover:text-brand-secondary transition-colors">Reviews</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li class="flex items-center"><i data-lucide="phone" class="w-4 h-4 mr-2 text-brand-secondary"></i> +91-9606260638</li>
+                        <li class="flex items-center"><i data-lucide="map-pin" class="w-4 h-4 mr-2 text-brand-secondary"></i> Suradhenupura, Bangalore</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; <span id="year"></span> TVA Swimming Pool Services. All rights reserved.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <span>JD Trust Verified</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 13. Mobile-only Sticky Call/WhatsApp Bar -->
+    <div class="md:hidden fixed bottom-0 left-0 w-full bg-white border-t border-gray-200 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.1)] z-50 flex">
+        <a href="tel:+919606260638" class="flex-1 flex justify-center items-center py-4 bg-brand-primary text-white font-bold text-sm">
+            <i data-lucide="phone" class="w-5 h-5 mr-2"></i> Call Now
+        </a>
+        <a href="https://wa.me/919606260638" target="_blank" class="flex-1 flex justify-center items-center py-4 bg-green-500 text-white font-bold text-sm">
+            <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i> WhatsApp
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        // Set current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Sticky Navbar Glass Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // Lightbox Logic
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+        
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.add('active');
+            document.body.classList.add('lightbox-open');
+        }
+        
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            document.body.classList.remove('lightbox-open');
+            setTimeout(() => { lightboxImg.src = ''; }, 300);
+        }
+
+        // Close lightbox on click outside image or Escape key
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && lightbox.classList.contains('active')) closeLightbox();
+        });
+    </script>
+
+    <!-- Motion animations -->
+    <script type="module">
+        import { animate, inView, stagger } from "https://cdn.jsdelivr.net/npm/motion@11.11.4/+esm";
+
+        // Only run animations if user doesn't prefer reduced motion
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        
+        if (!prefersReducedMotion) {
+            // Setup intersection observer for fade-in elements
+            inView(".motion-fade", (info) => {
+                animate(info.target, { opacity: 1, y: 0 }, { duration: 0.8, ease: [0.17, 0.55, 0.55, 1] });
+            }, { margin: "-50px" });
+
+            inView(".motion-scale", (info) => {
+                animate(info.target, { opacity: 1, scale: 1 }, { duration: 0.8, ease: [0.17, 0.55, 0.55, 1] });
+            }, { margin: "-50px" });
+
+            // Stagger animations for bento grid items
+            inView("#services .grid", (info) => {
+                animate(
+                    info.target.querySelectorAll(".motion-fade"),
+                    { opacity: 1, y: 0 },
+                    { delay: stagger(0.1), duration: 0.6, ease: "easeOut" }
+                );
+            }, { margin: "-50px" });
+        } else {
+            // Fallback for reduced motion
+            document.querySelectorAll('.motion-fade').forEach(el => {
+                el.style.opacity = '1';
+                el.style.transform = 'none';
+            });
+            document.querySelectorAll('.motion-scale').forEach(el => {
+                el.style.opacity = '1';
+                el.style.transform = 'none';
+            });
+        }
+    </script>
+</body>
+</html>
